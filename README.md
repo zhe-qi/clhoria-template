@@ -1,5 +1,8 @@
 # Clhoria - Harness-Engineered Backend Template
 
+> [!IMPORTANT]
+> Maintenance of Clhoria has ended. For new projects, we recommend [Verluma](https://github.com/zhe-qi/verluma), the successor to this template.
+
 English | [简体中文](./README.zh-CN.md)
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)

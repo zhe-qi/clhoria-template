@@ -1,5 +1,8 @@
 # Clhoria — 驾驭工程后端模板
 
+> [!IMPORTANT]
+> Clhoria 已停止维护。新项目建议使用后续模板 [Verluma](https://github.com/zhe-qi/verluma)。
+
 [English](./README.md) | 简体中文
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
